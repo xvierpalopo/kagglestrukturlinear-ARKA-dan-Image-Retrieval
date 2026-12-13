@@ -1,0 +1,52 @@
+# Local data, datasets, and media
+local-data/
+video_assets/
+data/
+dataset/
+datasets/
+images/
+
+# Heavy files and archives
+*.pdf
+*.csv
+*.parquet
+*.zip
+*.tar
+*.tar.gz
+*.7z
+
+# Model weights, embeddings, and serialized artifacts
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.onnx
+*.pkl
+*.joblib
+*.npy
+*.npz
+*.h5
+*.ckpt
+
+# Video and audio
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.mp3
+
+# Secrets and credentials
+kaggle.json
+.env
+.env.*
+*.key
+*.pem
+
+# OS, Python, Jupyter, and local tooling
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.claude/

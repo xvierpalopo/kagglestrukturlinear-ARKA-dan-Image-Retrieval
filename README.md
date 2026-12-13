@@ -181,8 +181,8 @@ Secara geometri, penggabungan ini setara dengan dot product pada direct sum 2944
 
 | Model AI | Tujuan Penggunaan | Link Chat |
 | --- | --- | --- |
-| Gemini | Task 1 (Project A.R.K.A.): penjelasan konsep Struktur Linear, eksplorasi ide pendekatan, dan bantuan penulisan serta debugging kode notebook. | Tidak tersedia (riwayat chat sudah tidak tersimpan) |
-| Claude | Task 2 (Image Retrieval): penjelasan konsep Struktur Linear, eksplorasi ide pendekatan, dan bantuan penulisan serta debugging kode notebook. | Tidak tersedia (riwayat chat sudah tidak tersimpan) |
+| Gemini | Task 1 (Project A.R.K.A.): Menjelaskan konsep Struktur Linear, Menulis dan menjelaskan kode, dan membantu membuat repo yang rapi dan readmne,| Tidak tersedia (riwayat chat sudah tidak tersimpan) |
+| Claude | Task 2 (Image Retrieval): Menjelaskan konsep Struktur Linear, Menulis dan menjelaskan kode, dan menggenerate gambar yang dibutuhkan | Tidak tersedia (riwayat chat sudah tidak tersimpan) |
 
 ## Referensi
 
